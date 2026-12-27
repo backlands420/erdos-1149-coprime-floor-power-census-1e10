@@ -1,0 +1,6 @@
+Blind reviewer (separate Claude instance; given only the definition f_1(n)=floor(sqrt n), f_3(n)=floor(n^(3/2)) and two windows; wrote its own Python program review/blind_count.py with exact math.isqrt; validated on [1,100] against a binary-search floor, and on 300 random n per window).
+W1 [9999000000,10000000000]: gcd(n,f_1)=1 -> 616919; gcd(n,f_3)=1 -> 607004
+W2 [1999000000,2000000000]: 618116; 607177
+[1,100]: 57 and 53 (equal to the census at N=100)
+All four window counts agree exactly with my window program (src/w1149_window_check.c, plain Euclid gcd).
+Not covered by the blind reviewer: the cumulative counts to 10^10 (they rest on src/c1149.c; the 10^9 values reproduce the original submission, and the windows cover 0.02% of the range).

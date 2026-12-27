@@ -1,0 +1,17 @@
+alpha=1/2 N=10^1 6 OK
+alpha=1/2 N=10^2 57 OK
+alpha=1/2 N=10^3 595 OK
+alpha=1/2 N=10^4 6009 OK
+alpha=1/2 N=10^5 60568 OK
+alpha=1/2 N=10^6 607585 OK
+alpha=1/2 N=10^7 6077065 OK
+alpha=1/2 N=10^8 60786973 OK
+alpha=1/2 N=10^9 607912025 OK
+alpha=1/2 N=10^10 6079221509 OK
+alpha=3/2 N=10^1 5 OK
+alpha=3/2 N=10^2 53 OK
+alpha=3/2 N=10^3 570 OK
+alpha=3/2 N=10^4 5909 OK
+alpha=3/2 N=10^5 59774 OK
+alpha=3/2 N=10^6 602415 OK
+mismatches 0
